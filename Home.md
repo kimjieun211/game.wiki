@@ -25,9 +25,12 @@
 **### 요약 및 매뉴얼**
 
 ![](http://postfiles5.naver.net/MjAxNzA2MTVfMjkg/MDAxNDk3NTAwNTkxMTk3.M3QVoHoSbn2Fv9ycbv17a6sxpdQK5uIO86LD4c7DBQMg.ozIASHyFLgTG2KGGGJ02yUgWKS814COw9iLqsOoIMR0g.JPEG.kimjieun211/%EC%8B%9C%EC%9E%91%ED%99%94%EB%A9%B4.JPG?type=w2)
+
 테트리스 시작 화면
 : 아무키나 누르면 게임이 시작된다.
+
 ![](http://postfiles7.naver.net/MjAxNzA2MTVfMzIg/MDAxNDk3NTAwNTYwMjEy.2v_O0iyJVWLTrlx3qdSAnOG_Ikf-11_HjrP5msjZHOwg.XSbd_mGMjWH5p1GeQ9RtnppZv_s-9A0l-ccbaOCTj2Ug.JPEG.kimjieun211/ffff.JPG?type=w2)
+
 테트리스 게임화면
 <사용 매뉴얼>
 -방향키나 ASD키로 왼쪽 아래 오른쪽으로 이동가능
@@ -39,12 +42,16 @@
 -U키 : 게임 속도 증가
  
 ![](http://postfiles15.naver.net/MjAxNzA2MTVfMjg2/MDAxNDk3NTAwNTYxMTcw.sgQD_Ufj4sLir4PKjG-kA759UpszGhWHx568IQh809Qg.gqtaVhzlTamCZBJzkz6lpbGADBCpDvYNjJjUndngV6Mg.JPEG.kimjieun211/hjjk.JPG?type=w2)
+
 게임 정지화면
 
 ![](http://postfiles7.naver.net/MjAxNzA2MTVfODYg/MDAxNDk3NTAwNTYwODA2.rUhqAnOwtB4mLKB0bTtECCgAVl85-MTRvBvQXal6Yj8g.AtqpvEug9X5mGGOTSJG0cTu7KD41Fwle-WytM1v3LMUg.JPEG.kimjieun211/ghj.JPG?type=w2)
+
 게임오버 화면
 
+
 **### 알고리즘 설명**
+
 블록모양을 array로 나타낸다.
 블록모양은 random함수를 써서 randomg하게 나타나게 한다.
 
